@@ -10,7 +10,7 @@ for(int i=0;i<num;i++){
      cin>>mynum[i];
 }
      for(int i=0;i<num-1;i++){
-    if((mynum[i]%2==0&&mynum[(i+1)]%2!=0)||(mynum[i]%2!=0)&&(mynum[(i+1)]%2==0))
+    if((mynum[i]%2==0&&mynum[(i+1)]%2!=0)||(mynum[i]%2!=0)&&(mynum[(i+1)]%2==0)){
 
     count++;
      }
